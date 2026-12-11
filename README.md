@@ -17,6 +17,8 @@ Write $`hA`$ for the set of sums of exactly $`h`$ elements of $`A`$, allowing re
 
 For example, at order 100, one basis has infinitely many elements whose individual deletion leaves a basis of order at least 172. The sharper bound in the [paper](PAPER.md) gives this value with $`T=10`$ and $`q=90`$.
 
+**Concurrent work.** [1337isnot1337](https://github.com/1337isnot1337/solved-conjectures/issues/1597#issuecomment-7638570516) posted a different candidate construction for the same limit shortly before this repository went public. We developed the digit-block proof independently. See the [comparison and links](PAPER.md#concurrent-work).
+
 ## How the proof was found
 
 [mk03133-netizen](https://github.com/mk03133-netizen) directed the project and is publishing this result. **GPT-6.3 Astra**, working through Codex, developed the mathematical argument, wrote the exposition and formalized the proof in Lean 4. A separate AI agent reviewed the original proof and checked the formal statement against the published definition. This is an AI-generated research result. External mathematical review is welcome.
